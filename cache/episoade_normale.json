@@ -12045,267 +12045,397 @@
 "foxkids|Jim Button": {
 "canal": "foxkids",
 "serial": "Jim Button",
-"tt": "tt0251514",
+"tt": "tt8123326",
 "episoade": [
 [
 1,
 1,
-"Episode 1"
+"Episodul 1"
 ],
 [
 1,
 2,
-"Episode 2"
+"Episodul 2"
 ],
 [
 1,
 3,
-"Episode 3"
+"Episodul 3"
 ],
 [
 1,
 4,
-"Episode 4"
+"Episodul 4"
 ],
 [
 1,
 5,
-"Episode 5"
+"Episodul 5"
 ],
 [
 1,
 6,
-"Episode 6"
+"Episodul 6"
 ],
 [
 1,
 7,
-"Episode 7"
+"Episodul 7"
 ],
 [
 1,
 8,
-"Episode 8"
+"Episodul 8"
 ],
 [
 1,
 9,
-"Episode 9"
+"Episodul 9"
 ],
 [
 1,
 10,
-"Episode 10"
+"Episodul 10"
 ],
 [
 1,
 11,
-"Episode 11"
+"Episodul 11"
 ],
 [
 1,
 12,
-"Episode 12"
+"Episodul 12"
 ],
 [
 1,
 13,
-"Episode 13"
+"Episodul 13"
 ],
 [
 1,
 14,
-"Episode 14"
+"Episodul 14"
 ],
 [
 1,
 15,
-"Episode 15"
+"Episodul 15"
 ],
 [
 1,
 16,
-"Episode 16"
+"Episodul 16"
 ],
 [
 1,
 17,
-"Episode 17"
+"Episodul 17"
 ],
 [
 1,
 18,
-"Episode 18"
+"Episodul 18"
 ],
 [
 1,
 19,
-"Episode 19"
+"Episodul 19"
 ],
 [
 1,
 20,
-"Episode 20"
+"Episodul 20"
 ],
 [
 1,
 21,
-"Episode 21"
+"Episodul 21"
 ],
 [
 1,
 22,
-"Episode 22"
+"Episodul 22"
 ],
 [
 1,
 23,
-"Episode 23"
+"Episodul 23"
 ],
 [
 1,
 24,
-"Episode 24"
+"Episodul 24"
 ],
 [
 1,
 25,
-"Episode 25"
+"Episodul 25"
 ],
 [
 1,
 26,
-"Episode 26"
+"Episodul 26"
+],
+[
+1,
+27,
+"Episodul 27"
+],
+[
+1,
+28,
+"Episodul 28"
+],
+[
+1,
+29,
+"Episodul 29"
+],
+[
+1,
+30,
+"Episodul 30"
+],
+[
+1,
+31,
+"Episodul 31"
+],
+[
+1,
+32,
+"Episodul 32"
+],
+[
+1,
+33,
+"Episodul 33"
+],
+[
+1,
+34,
+"Episodul 34"
+],
+[
+1,
+35,
+"Episodul 35"
+],
+[
+1,
+36,
+"Episodul 36"
+],
+[
+1,
+37,
+"Episodul 37"
+],
+[
+1,
+38,
+"Episodul 38"
+],
+[
+1,
+39,
+"Episodul 39"
+],
+[
+1,
+40,
+"Episodul 40"
+],
+[
+1,
+41,
+"Episodul 41"
+],
+[
+1,
+42,
+"Episodul 42"
+],
+[
+1,
+43,
+"Episodul 43"
+],
+[
+1,
+44,
+"Episodul 44"
+],
+[
+1,
+45,
+"Episodul 45"
+],
+[
+1,
+46,
+"Episodul 46"
+],
+[
+1,
+47,
+"Episodul 47"
+],
+[
+1,
+48,
+"Episodul 48"
+],
+[
+1,
+49,
+"Episodul 49"
+],
+[
+1,
+50,
+"Episodul 50"
+],
+[
+1,
+51,
+"Episodul 51"
+],
+[
+1,
+52,
+"Episodul 52"
 ],
 [
 2,
 1,
-"Episode 1"
+"Jim Button and the wild 13"
 ],
 [
 2,
 2,
-"Episode 2"
+"Gurumuschs Magnet"
 ],
 [
 2,
 3,
-"Episode 3"
+"The Perpetum Mobil"
 ],
 [
 2,
 4,
-"Episode 4"
+"Mr. Tur Tur is afraid"
 ],
 [
 2,
 5,
-"Episode 5"
+"Molly is lost"
 ],
 [
 2,
 6,
-"Episode 6"
+"The Prophecy of the golden Dragon"
 ],
 [
 2,
 7,
-"Episode 7"
+"A stowaway"
 ],
 [
 2,
 8,
-"Episode 8"
+"The wild 13 strikes back"
 ],
 [
 2,
 9,
-"Episode 9"
+"Uschaurischuum and the blue shellfish"
 ],
 [
 2,
 10,
-"Episode 10"
+"Pi Pa Po takes off"
 ],
 [
 2,
 11,
-"Episode 11"
+"Mess"
 ],
 [
 2,
 12,
-"Episode 12"
+"Jim in the trap"
 ],
 [
 2,
 13,
-"Episode 13"
+"The flying island"
 ],
 [
 2,
 14,
-"Episode 14"
+"The lonely prince"
 ],
 [
 2,
 15,
-"Episode 15"
+"The Book Castle"
 ],
 [
 2,
 16,
-"Episode 16"
+"In the Sheet Forest"
 ],
 [
 2,
 17,
-"Episode 17"
+"The Weathermachine"
 ],
 [
 2,
 18,
-"Episode 18"
+"Over the thousand Mountain Top´s"
 ],
 [
 2,
 19,
-"Episode 19"
+"Emma makes music"
 ],
 [
 2,
 20,
-"Episode 20"
+"Ping Pong´s rescue"
 ],
 [
 2,
 21,
-"Episode 21"
+"Comeback to the Dragontown"
 ],
 [
 2,
 22,
-"Episode 22"
+"King Lormoral"
 ],
 [
 2,
 23,
-"Episode 23"
+"Pi Pa Po´s Revenge"
 ],
 [
 2,
 24,
-"Episode 24"
+"The Land, that should not be"
 ],
 [
 2,
 25,
-"Episode 25"
+"The crystal of eternity"
 ],
 [
 2,
 26,
-"Episode 26"
+"The prince of Jimballa"
 ]
 ]
 },
